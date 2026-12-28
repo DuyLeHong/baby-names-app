@@ -7,6 +7,7 @@
 - **Download:** https://apps.apple.com/app/id1413574330
 - **Website and tools:** https://baby-names-app.pages.dev/
 - **Project page:** https://duylehong.github.io/baby-names-app/
+- **Ghana day names cheat sheet (gist):** https://gist.github.com/DuyLeHong/2044527d87834f8b6afb1bb7a396fb4c
 - **On hdpsolutions.com:** https://hdpsolutions.com/apps/baby-names/
 
 ## What you can do
